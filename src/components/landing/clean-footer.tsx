@@ -71,7 +71,7 @@ export function CleanFooter() {
               <span>100% Gated by Institutional Student Email &amp; ID</span>
             </div>
 
-            {/* Social channels with official priorities: Instagram > LinkedIn > X */}
+            {/* Social channels with official priorities: Instagram > LinkedIn > X > Discord */}
             <div className="mt-6 flex flex-wrap items-center gap-3 text-xs">
               <a
                 href="https://www.instagram.com/campusloop.space/"
@@ -102,6 +102,16 @@ export function CleanFooter() {
                 aria-label="X @mycampusloop"
               >
                 X (Twitter)
+              </a>
+              <span className="text-muted-foreground/40 hidden sm:inline">•</span>
+              <a
+                href="https://discord.gg/j5kVeK4e8r"
+                target="_blank"
+                rel="noreferrer"
+                className="text-muted-foreground hover:text-foreground font-semibold transition-colors"
+                aria-label="Discord CampusLoop community"
+              >
+                Discord
               </a>
             </div>
           </div>
